@@ -2,7 +2,7 @@ namespace: lang-learn
 inference:
   image:
     repository: ghcr.io/rickdevma100/inference
-    tag: sha-2fd336a4988d
+    tag: sha-5b5ae1e3b6c7
   minReplicas: 1
   maxReplicas: 2
   backend: "external"
@@ -53,4 +53,4 @@ mlflow:
   enabled: true
 api:
   image:
-    tag: sha-2fd336a4988d
+    tag: sha-5b5ae1e3b6c7
